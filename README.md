@@ -4,7 +4,7 @@ Ask questions about your PDFs by typing or speaking. The agent retrieves passage
 
 ## Demo
 
-[▶ Watch the demo](demo/securedocs_demo.mp4) (waiting time trimmed)
+[▶ Watch the demo]([demo/securedocs_demo.mp4](https://github.com/Tamannapanwar17/Securedocs-agent/blob/main/securedocs_demo.mp4)) (waiting time trimmed)
 
 ## How it works
 
