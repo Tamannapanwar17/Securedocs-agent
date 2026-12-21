@@ -1,0 +1,15 @@
+langchain-core>=1.0
+langchain-ollama>=1.0
+numpy
+langchain-text-splitters>=1.0
+langchain-community
+langgraph>=1.0
+langgraph-checkpoint-sqlite
+pypdf
+fastapi
+uvicorn
+python-multipart
+streamlit
+requests
+
+faster-whisper
