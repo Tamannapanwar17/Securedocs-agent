@@ -10,3 +10,4 @@ Built with LangGraph, LangChain, Ollama, SQLite, FastAPI, Streamlit and Whisper.
     uvicorn app.api:app
     python -m streamlit run ui.py
 
+
